@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chelsea Powell – Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family:'Montserrat', sans-serif; background:#fff0fb; color:#333; overflow-x:hidden; }
+    a { text-decoration:none; color:inherit; }
+
+    .container { max-width:1200px; margin:0 auto; padding:20px; }
+
+    /* Header */
+    header {
+      text-align:center;
+      padding:50px 20px;
+      background: linear-gradient(135deg,#ff66b3,#ff99cc);
+      color:white;
+      position:relative;
+      border-radius:15px;
+      margin-bottom:30px;
+    }
+    header img.profile-pic { width:150px; border-radius:50%; border:4px solid gold; box-shadow:0 0 20px rgba(255,215,0,0.5); }
+    header h1 { font-size:3rem; margin:20px 0 10px; text-shadow:0 0 15px #fff; }
+    header p.subhead { font-size:1.2rem; text-shadow:0 0 10px #fff; }
+
+    /* Sparkles in header */
+    .sparkle { position:absolute; width:6px; height:6px; background:gold; border-radius:50%; animation:sparkle 3s infinite alternate; }
+    @keyframes sparkle {
+      0%,100% { transform: scale(1) rotate(0deg); opacity:1; }
+      50% { transform: scale(2) rotate(180deg); opacity:0.5; }
+    }
+
+    /* Navigation */
+    nav ul { display:flex; justify-content:center; list-style:none; background:#ffb3d9; padding:15px 0; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+    nav li { margin:0 20px; }
+    nav a { font-weight:700; color:white; transition:0.3s; }
+    nav a:hover { text-decoration:underline; }
+
+    main { display:flex; flex-wrap:wrap; gap:30px; margin-top:30px; }
+    .main-content { flex:3; min-width:300px; }
+    aside.sidebar { flex:1; min-width:250px; }
+
+    section { margin-bottom:40px; }
+    h2 { color:#ff66b3; font-size:2rem; margin-bottom:15px; text-shadow:0 0 5px gold; text-align:center; }
+    h3 { color:#cc3385; margin-bottom:10px; }
+    p, ul { line-height:1.6; }
+    ul { list-style:disc; padding-left:20px; }
+
+    /* Project cards */
+    .project {
+      background:#fff0f5;
+      padding:20px;
+      border-radius:15px;
+      box-shadow:0 8px 20px rgba(255,102,179,0.3);
+      position:relative;
+      margin-bottom:30px;
+      overflow:hidden;
+    }
+    .video-container {
+      position:relative;
+      padding-bottom:56.25%;
+      height:0;
+      overflow:hidden;
+      border-radius:15px;
+      margin-top:15px;
+    }
+    .video-container iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+    .project img { max-width:100%; border-radius:15px; margin-top:15px; box-shadow:0 5px 15px rgba(255,102,179,0.3); }
+
+    /* Footer */
+    footer { text-align:center; padding:30px 20px; background:#ff66b3; color:white; border-radius:10px; margin-top:50px; }
+
+    @media(max-width:768px){
+      header h1{ font-size:2rem; }
+      nav ul{ flex-wrap:wrap; }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+      <img src="images/CHELSEA.png" alt="Chelsea Powell" class="profile-pic">
+      <h1 class="moving-heading">Chelsea Powell</h1>
+      <p class="subhead">Actress | Dancer | Television Personality</p>
+      <!-- Sparkles -->
+      <div class="sparkle" style="top:20%; left:15%;"></div>
+      <div class="sparkle" style="top:40%; left:70%;"></div>
+      <div class="sparkle" style="top:60%; left:30%;"></div>
+      <div class="sparkle" style="top:25%; left:50%;"></div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <!-- Left Column -->
+      <section class="main-content">
+        <section id="about">
+          <h2>About Me</h2>
+          <p>Chelsea Powell is an accomplished actress with experience on national television, including work on the Disney Channel. She is passionate about performance, connecting with audiences, and bringing stories to life on screen.</p>
+        </section>
+
+        <section id="experience">
+          <h2>Work Experience</h2>
+          <article> 
+            <h3>Disney Channel – Actress</h3>
+            <p>2018 – 2022<br>Featured in multiple Disney Channel productions, portraying dynamic characters and engaging audiences with professionalism and creativity.</p>
+          </article>
+          <article>
+            <h3>Television Guest Appearances</h3>
+            <p>2016 – 2018<br>Appeared on several television programs, showcasing acting versatility and strong on-camera presence.</p>
+          </article>
+        </section>
+
+        <section id="training">
+          <h2>Training & Achievements</h2>
+          <article>
+            <h3>Dance & Cheerleading</h3>
+            <p>Performed as a competitive cheerleader and trained in multiple dance styles including jazz, hip hop, contemporary, and ballet. Represented Australia in international showcases.</p>
+          </article>
+          <article>
+            <h3>Workshops & Professional Training</h3>
+            <ul>
+              <li>Advanced acting workshops</li>
+              <li>Dance intensives in the USA</li>
+              <li>Ongoing vocal and performance training</li>
+              <li>Mentorship under industry professionals</li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+          <h2>Projects</h2>
+
+          <!-- Step Into Rhythm -->
+          <div class="project">
+            <h3>Step Into Rhythm – Performance & Film</h3>
+            <p>This project focuses on dance storytelling, combining choreography, cinematography, and engaging visual design to create an immersive audience experience.</p>
+           <div class="video-container">
+  <iframe src="https://player.vimeo.com/video/1136345631" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+            <img src="YOUR_STEP_IMAGE_URL" alt="Step Into Rhythm Trailer">
+            <div class="sparkle"></div>
+          </div>
+
+          <!-- Neural Command -->
+<div class="project">
+  <h3>Neural Command – Short Film</h3>
+  <p>A creative short film exploring themes of AI and modern society. This project combines sound design, lighting, and narrative storytelling to produce a visually compelling experience.</p>
+  <div class="video-container">
+    <iframe src="https://player.vimeo.com/video/1136347205" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  <img src="YOUR_NEURAL_IMAGE_URL" alt="Neural Command Image">
+  <div class="sparkle"></div>
+</div>
+
+        </section>
+      </section>
+
+      <!-- Right Column / Sidebar -->
+      <aside class="sidebar">
+        <section id="skills">
+          <h2>Skills</h2>
+          <ul>
+            <li>On-camera Performance</li>
+            <li>Improvisation</li>
+            <li>Public Speaking</li>
+            <li>Script Memorisation</li>
+            <li>Collaboration</li>
+          </ul>
+        </section>
+
+        <section id="achievements">
+          <h2>Achievements</h2>
+          <ul>
+            <li>Featured on Disney Channel productions</li>
+            <li>Guest roles on national TV</li>
+            <li>Professional dance performances overseas</li>
+            <li>Cheerleading competitions and showcases</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+      <p>Email: chelseapowell404@gmail.com</p>
+      <p>Instagram: @cchelseapowell</p>
+      <p>&copy; 2025 Chelsea Powell</p>
+    </footer>
+  </div>
+</body>
+</html>
